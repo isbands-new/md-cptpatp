@@ -1,1 +1,203 @@
-
+{
+ "jenjang": "SD",
+ "mapel": [
+  {
+   "kode": "BIND",
+   "mapel": "Bahasa Indonesia",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "BIND.json",
+   "jumlah_tp": 61,
+   "versi": "1.0",
+   "tanggal": "2026-12-23"
+  },
+  {
+   "kode": "ING",
+   "mapel": "Bahasa Inggris",
+   "fase": [
+    "B",
+    "C"
+   ],
+   "kelas": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "ING.json",
+   "jumlah_tp": 48,
+   "versi": "1.0",
+   "tanggal": "2026-12-24"
+  },
+  {
+   "kode": "IPAS",
+   "mapel": "Ilmu Pengetahuan Alam dan Sosial (IPAS)",
+   "fase": [
+    "B",
+    "C"
+   ],
+   "kelas": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "IPAS.json",
+   "jumlah_tp": 37,
+   "versi": "1.0",
+   "tanggal": "2026-12-23"
+  },
+  {
+   "kode": "KA",
+   "mapel": "Koding dan Kecerdasan Artifisial",
+   "fase": [
+    "C"
+   ],
+   "kelas": [
+    5,
+    6
+   ],
+   "file": "KA.json",
+   "jumlah_tp": 25,
+   "versi": "1.0",
+   "tanggal": "2026-12-24"
+  },
+  {
+   "kode": "MAT",
+   "mapel": "Matematika",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "MAT.json",
+   "jumlah_tp": 107,
+   "versi": "1.0",
+   "tanggal": "2026-12-23"
+  },
+  {
+   "kode": "PAI",
+   "mapel": "Pendidikan Agama Islam dan Budi Pekerti",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "PAI.json",
+   "jumlah_tp": 76,
+   "versi": "1.0",
+   "tanggal": "2026-12-24"
+  },
+  {
+   "kode": "PJOK",
+   "mapel": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "PJOK.json",
+   "jumlah_tp": 59,
+   "versi": "1.2",
+   "tanggal": "2026-12-23"
+  },
+  {
+   "kode": "PNC",
+   "mapel": "Pendidikan Pancasila",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "PNC.json",
+   "jumlah_tp": 61,
+   "versi": "1.0",
+   "tanggal": "2026-12-23"
+  },
+  {
+   "kode": "SENI",
+   "mapel": "Seni dan Budaya",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "SENI.json",
+   "jumlah_tp": 128,
+   "versi": "1.0",
+   "tanggal": "2026-12-24"
+  },
+  {
+   "kode": "SUND",
+   "mapel": "Bahasa Sunda",
+   "fase": [
+    "A",
+    "B",
+    "C"
+   ],
+   "kelas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "file": "SUND.json",
+   "jumlah_tp": 96,
+   "versi": "1.1",
+   "tanggal": "2026-12-24"
+  }
+ ]
+}
